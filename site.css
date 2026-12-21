@@ -1,0 +1,41 @@
+@font-face{font-family:Outfit;src:url(Outfit-Regular.ttf) format('truetype');font-display:swap}
+@font-face{font-family:Outfit;src:url(Outfit-ExtraBold.ttf) format('truetype');font-weight:800;font-display:swap}
+:root{color-scheme:light;--ink:#312354;--violet:#5031cb;--mint:#ddfbef;--sky:#d8f9ff;--border:#d2dcf0}
+*{box-sizing:border-box}
+body{font:1.12rem/1.55 Outfit,'Segoe UI',sans-serif;color:var(--ink);margin:0;background:#fff;overflow-wrap:anywhere}
+header,footer,.intro{max-width:72rem;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.25rem clamp(1.2rem,4vw,3rem)}
+a{color:var(--violet);text-underline-offset:.2em;text-decoration-thickness:1.5px}
+a:hover{color:#17216b}
+:focus-visible{outline:3px solid #5937dc;outline-offset:5px}
+header,footer,h1,h2,summary,.lead,strong,.jump{font-weight:800}
+header,footer{font-size:1rem}
+.studio{display:flex;gap:.7rem;align-items:center;text-decoration:none;color:inherit;font-size:1.18rem}
+.studio img{border-radius:27%}
+.intro{display:grid;grid-template-columns:.85fr 1.35fr;gap:3rem;padding-block:3.4rem;background:var(--sky);box-shadow:0 0 0 100vmax var(--sky);clip-path:inset(0 -100vmax)}
+.intro img{width:100%;height:auto;border-radius:1.8rem;box-shadow:0 6px 0 #a0cbe4}
+.intro p{max-width:34ch}
+.jump{display:inline-block;color:white;text-decoration:none;background:var(--violet);padding:.68rem 1.45rem;border-radius:2rem;box-shadow:0 4px 0 #37248e}
+.jump:hover{background:#37248e;color:white}
+.reading{width:min(100% - 2.4rem,42rem);margin:3.25rem auto;scroll-margin-top:2rem}
+h1,h2{line-height:1.1;letter-spacing:-.035em;margin:0}
+h1{font-size:clamp(2.15rem,4vw,3.5rem)}
+h2{font-size:clamp(1.55rem,3vw,2rem);margin:2.1rem 0 1rem}
+.lead{font-size:1.28rem;margin:.6rem 0;color:var(--violet)}
+details{border-bottom:1px solid var(--border)}
+summary{cursor:pointer;padding:1.1rem 0;line-height:1.35}
+summary::marker{color:var(--violet)}
+details p{margin:0 0 1rem}
+.contact{margin:2.8rem 0 0;padding:1.7rem;background:var(--mint);border-radius:1.5rem}
+.contact h2{margin-top:0}
+.contact p{margin-bottom:0}
+li{margin:.45rem 0}
+footer{border-top:1px solid var(--border);padding-block:2rem}
+@media(max-width:760px){
+  .intro{grid-template-columns:1fr;gap:2rem;padding-block:2rem}
+  .intro img{grid-row:1;max-width:35rem}
+  .reading{margin-block:2.2rem}
+  .studio{font-size:1rem;gap:.5rem}
+  .studio img{width:30px;height:30px}
+  header,footer{font-size:.93rem;flex-wrap:wrap}
+  .contact{padding:1.3rem}
+}
